@@ -1,0 +1,42 @@
+services:
+  - type: web
+    name: ideal-life-friends
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: corepack pnpm install --frozen-lockfile --prod=false && corepack pnpm run build
+    startCommand: node dist/server/index.mjs
+    healthCheckPath: /healthz
+    maxShutdownDelaySeconds: 60
+    autoDeployTrigger: commit
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        fromDatabase:
+          name: ideal-life-playtest-db
+          property: connectionString
+      - key: PLAYTEST_ACCESS_CODE
+        sync: false
+      - key: PLAYTEST_SESSION_SECRET
+        generateValue: true
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: OPENAI_GOAL_MODEL
+        value: gpt-6-luna
+      - key: OPENAI_ROOM_MODEL
+        value: gpt-6-luna
+      - key: OPENAI_FUTURE_MODEL
+        value: gpt-6.1-sol
+      - key: OPENAI_IMAGE_MODEL
+        value: gpt-image-2.5-flare
+      - key: OPENAI_IMAGE_QUALITY
+        value: medium
+
+databases:
+  - name: ideal-life-playtest-db
+    databaseName: ideal_life_playtest
+    user: ideal_life_playtest
+    plan: free
+    region: singapore
+    ipAllowList: []

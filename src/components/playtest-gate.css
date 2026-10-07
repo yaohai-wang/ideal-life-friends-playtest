@@ -1,0 +1,14 @@
+.playtest-entry { min-height: 100dvh; display: grid; place-items: center; padding: 24px 16px; background: linear-gradient(#1e352a66, #1e352a99), url('/welcome/garden-world-v3.png') center / cover; }
+.playtest-card { width: min(100%, 420px); padding: 28px; color: #382c1c; background: #fff6df; border: 3px solid #8e6840; border-radius: 16px; box-shadow: 0 16px 48px #17281f66; }
+.playtest-label { margin: 0 0 8px; color: #5b7144; font-size: 1rem; }
+.playtest-card h1 { margin: 0 0 24px; font-size: 2rem; line-height: 1.3; }
+.playtest-card form { display: grid; gap: 12px; }
+.playtest-card label { font-size: 1rem; line-height: 1.5; }
+.playtest-card input { width: 100%; padding: 12px; color: #382c1c; background: #fffdfa; border: 2px solid #ae8959; border-radius: 8px; font-size: 1rem; }
+.playtest-card button { min-height: 48px; border: 2px solid #425936; border-radius: 8px; background: #587846; color: white; font-size: 1rem; cursor: pointer; }
+.playtest-card button:disabled { opacity: .6; cursor: default; }
+.playtest-card input:focus-visible, .playtest-card button:focus-visible { outline: 3px solid #3468a4; outline-offset: 3px; }
+.playtest-help { margin: 18px 0 0; font-size: .875rem; line-height: 1.7; color: #64503b; }
+.playtest-error { margin: 0; color: #92332b; font-size: 1rem; line-height: 1.5; }
+.playtest-notice { padding: 8px 16px; background: #fff0c3; color: #5b4425; font-size: .875rem; text-align: center; }
+@media (max-width: 360px) { .playtest-card { padding: 22px 18px; } }
