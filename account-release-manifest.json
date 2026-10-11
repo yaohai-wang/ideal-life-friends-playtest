@@ -1,7 +1,7 @@
 {
   "archive": "account-release.tar.gz",
-  "sha256": "a6f359d842edd705e452b36f6220add7fe017080c5e7a6c9f7c7ececf8814add",
-  "bytes": 21133510,
+  "sha256": "983d3df40f34a293214a241dce1779a1290676375e3c1dfe910cedea297fdfea",
+  "bytes": 21262021,
   "files": [
     {
       "path": ".dockerignore",
@@ -9,7 +9,7 @@
     },
     {
       "path": ".env.example",
-      "sha256": "8b577e9a9581f66a03760094dd600ebc041806ed53c68b82f4dbfe7ddb48987a"
+      "sha256": "a2bb0cc21b277e6b0f8d5d9283ede2bd4eaf194ebabf25f0da76ee0430260f42"
     },
     {
       "path": "Dockerfile",
@@ -25,7 +25,7 @@
     },
     {
       "path": "package.json",
-      "sha256": "dd7dd2f082b827ed31c54ca6bdfeeaccbec887b6249199a24bbb597f97c493d6"
+      "sha256": "58ec27c8a85dfa1885c239eba749d532f40dc102318b5fb95a2727a164d89a50"
     },
     {
       "path": "playwright.config.ts",
@@ -81,11 +81,11 @@
     },
     {
       "path": "public/models/cottage-furniture.glb",
-      "sha256": "0956d6acb700e63c26f330e83b02e115fc049553fd78b60e0e919c0f26c0f7b3"
+      "sha256": "a3d7e647a07327b3a661750dbce75b7b98f7639ead610d093b407b6d8dea51c7"
     },
     {
       "path": "public/models/index.html",
-      "sha256": "e4e652d0131afea105bb713c150ea41d6bdb726fe0e393d05999dd679c6d69f5"
+      "sha256": "1910c5b6d0e1261573786aaa6dc524da6e93cd4f6aefbea8cdef3a17c951354f"
     },
     {
       "path": "public/models/previews/bed.png",
@@ -186,6 +186,10 @@
     {
       "path": "public/models/previews/cottage-bath-shelves.png",
       "sha256": "9b766793737f982d2349a42fc4da8015ada6e2c1a0ad519121f688188e8fb804"
+    },
+    {
+      "path": "public/models/previews/cottage-bath-shower-enclosure.png",
+      "sha256": "cf99f91c6c3072d784247dfe56108aaaf62e812bf11238829e8d0804b593e42b"
     },
     {
       "path": "public/models/previews/cottage-bath-shower.png",
@@ -556,6 +560,10 @@
       "sha256": "8b89843ff54a7e5671adb99ba074ea000070ee3ec14d8e6f3f5e786c5bf451e4"
     },
     {
+      "path": "public/models/previews/cottage-tv-console.png",
+      "sha256": "06e2c7d0cf307cd48651560760823d57555e1c0cb86cb0208aa5afad1252a229"
+    },
+    {
       "path": "public/models/previews/cottage-vanity.png",
       "sha256": "ea9413a9b64dfd405e46b1a1a95a920bc02d2f67fb953d7644c2efb0a170ee06"
     },
@@ -696,6 +704,10 @@
       "sha256": "1f53d444a4306044bb0979021dc3fbe17178d1c846dccddad1dcec41cf14c925"
     },
     {
+      "path": "scripts/check-ai-live.ts",
+      "sha256": "7da7b9f32e4b2ad7530e71adbb5a43a2241ce2994b5817075bf012ad33a03936"
+    },
+    {
       "path": "scripts/check-production.mjs",
       "sha256": "aa54e76ce456cf1878303303b3a92139448fe932a5bbf62a30d395bb6f102e41"
     },
@@ -705,7 +717,7 @@
     },
     {
       "path": "scripts/export-cottage-furniture.ts",
-      "sha256": "1a70d4e9e148f7a257118e82a6d674742e661796366a7bd48eea1715d7c26b25"
+      "sha256": "83fe37077abc04e75bc2465448197cebceed379fcefd23520aa0696f834c0c15"
     },
     {
       "path": "scripts/generate-examples.mjs",
@@ -732,20 +744,32 @@
       "sha256": "b0a8e8042c37f8dd8a2e5c0e3f8861b9f96a329f101742a1de2027a1b0498821"
     },
     {
+      "path": "server/ai-diagnostics.ts",
+      "sha256": "14636f391cf9ac78a095b87fb291e28cf604c60157654584217f12cd4a24a549"
+    },
+    {
+      "path": "server/ai-errors.ts",
+      "sha256": "fa6ce158879d6d10ee4283d88056b615b8d4d0b2d12787746da9fd854ff8b819"
+    },
+    {
       "path": "server/ai.ts",
-      "sha256": "2b602771ca30afedfcf3702410b3ab95977963fc56b2a205e212d62c9431edd5"
+      "sha256": "8d506366ebbe6164b026fee6d1d08011307d70dd9c44bdb19b09da6bcb14683c"
     },
     {
       "path": "server/app.ts",
-      "sha256": "85f6eaf501cd852ad3decf90ec604f836dcc873642aa72f602b7b9984a628a1d"
+      "sha256": "6963176115137e1f71a3506d0f8328335e1e48e856225c9236e3d4e7bb0a347d"
+    },
+    {
+      "path": "server/future-render.ts",
+      "sha256": "8479e8773abb239d2dccf1f1e8e32c7561e35e6cf4cbb9caef5516cebb006fd1"
     },
     {
       "path": "server/index.ts",
-      "sha256": "5078c46b860ea9d9c8ab8fba2553a345b06949a2caa92540c3bd870a778d0619"
+      "sha256": "9ed22338e8b3efd61c015aa36ec676375d1d3c3f4695958a21e06cbc48914110"
     },
     {
       "path": "server/life-ai.ts",
-      "sha256": "d0ff85bc18965384a7cd8c9a2611ac6de4e0ae404b6b7552af4d4fab473a7065"
+      "sha256": "b088b29d02d2b78e4027d2ed08aff2139ccc29ef13e529166cc5dc7832470ab8"
     },
     {
       "path": "server/operation-store.ts",
@@ -757,7 +781,7 @@
     },
     {
       "path": "src/account/account.css",
-      "sha256": "96a791150cd6ea7225b6372dca9c5918587e0688caba26e1c88a59ab4a51d89f"
+      "sha256": "533fa958dd77dd5a7b9bc7e671948916d9219858b02e77fc7b74eed841964505"
     },
     {
       "path": "src/account/AccountProvider.tsx",
@@ -793,7 +817,7 @@
     },
     {
       "path": "src/App.tsx",
-      "sha256": "ba8a5b23695aeff754a5c5f85a82bdb4b94666b1b348acb5f4762fb1e570a713"
+      "sha256": "e2084bf55ca48c1a268ee6f327b9f70591c238a056475f63eda7647ea56592dc"
     },
     {
       "path": "src/components/ControlIcon.tsx",
@@ -809,7 +833,7 @@
     },
     {
       "path": "src/config/bathroom-furniture.ts",
-      "sha256": "dd683b06f9fbf30bebff93b49175e4bbe9284d3249aa8964df04acb19e80f374"
+      "sha256": "1803d983adf76f2a4019ffc40b6d6b85b072f04e175cd47f2b2660cc16317015"
     },
     {
       "path": "src/config/catalog.ts",
@@ -817,7 +841,11 @@
     },
     {
       "path": "src/config/cottage-furniture.ts",
-      "sha256": "e9ab044cc788716c51a26d8ebf30e47637970d941e26dcff3eaa6bc15c5f54b1"
+      "sha256": "8e17542672f5d689ed82a3532c7365452d7211cc51def183e190b9671939c020"
+    },
+    {
+      "path": "src/config/furnished-apartment.ts",
+      "sha256": "533299a1dc375d3f8fd0fc762a39c81843c67958c415391dc3dfeea1b58a8f60"
     },
     {
       "path": "src/domain/actions.ts",
@@ -829,7 +857,7 @@
     },
     {
       "path": "src/domain/backup.ts",
-      "sha256": "02b2852ab0e1475b923406dd2e03359420a38b5b6f1149da7f24c022a42558c5"
+      "sha256": "5c0d35a3e98b29b348dbe1697898003d601c3d150906bf74e0572c13e061af30"
     },
     {
       "path": "src/domain/chapters.ts",
@@ -842,6 +870,14 @@
     {
       "path": "src/domain/economy.ts",
       "sha256": "648c995bf6a0030e8103196c4987d0c959e6ea64256af5d8a41d732fc43b577d"
+    },
+    {
+      "path": "src/domain/furnished-apartment-revision.ts",
+      "sha256": "6bd18d97ae0ae41b22c9c40f8fb01f02f227d498bc057bb095c19e669cf96f7f"
+    },
+    {
+      "path": "src/domain/furnished-apartment.ts",
+      "sha256": "d632d18ca8eb2eb9ad95de522a96b6cba15aefdb20f53ece521fddaaeec38c33"
     },
     {
       "path": "src/domain/future.ts",
@@ -869,7 +905,7 @@
     },
     {
       "path": "src/domain/photos.ts",
-      "sha256": "75eb2fd77fbdff3ce58b2ff157583d8099902a8e56d8b4566d7967f73353f847"
+      "sha256": "b2f53ddd0b6cd8300773bb8433e9af96ef85879136191cddba6dec96ca67ed00"
     },
     {
       "path": "src/domain/planning.ts",
@@ -933,7 +969,7 @@
     },
     {
       "path": "src/features/future/FuturePage.tsx",
-      "sha256": "7ccecfc3ce7b3eca76154054da1e9893bc466b756e539058005495a8a996b973"
+      "sha256": "d24402cd7789fc15e25b4c420a9e270eb1ff0195309f75269d0c93dffa5904a9"
     },
     {
       "path": "src/features/gallery/GalleryPage.tsx",
@@ -941,7 +977,7 @@
     },
     {
       "path": "src/features/home/BathroomModels.ts",
-      "sha256": "5bb94c730594ca4b53bafc1dbe1c511872ff59a7306b6819fe4c6dc36f48fa32"
+      "sha256": "959fdfd5b7d3ffcff73b9ead144d9a273b25c1f7e988b90acd97c38d8e00f0c7"
     },
     {
       "path": "src/features/home/cottage-theme.css",
@@ -961,7 +997,7 @@
     },
     {
       "path": "src/features/home/FurnitureModels.ts",
-      "sha256": "4cce51802d7f0d43961c1d0445c6739b3b50c785e3c782c3932271ff76b2d341"
+      "sha256": "4ae28d78c0c3434d5079b55a66355fbffad4985767fef6ec85b677cc75e9fc03"
     },
     {
       "path": "src/features/home/FurniturePreview.tsx",
@@ -981,7 +1017,7 @@
     },
     {
       "path": "src/features/home/HouseArchitecture.ts",
-      "sha256": "eb2e617e9947b893866e5ae925e9c09f120018781b07e88e18c219490a7921bb"
+      "sha256": "d0515aaf1ca4da34b17f3f0d96f7f448ab7e9a5cdf6607297c747109a0a6b28f"
     },
     {
       "path": "src/features/home/HouseFixturesEditor.tsx",
@@ -993,7 +1029,7 @@
     },
     {
       "path": "src/features/home/PhotoPanel.tsx",
-      "sha256": "dd5767df314d9f35515e52de976da7a4ac5322445930a99fd8e7232d7d0f2f9f"
+      "sha256": "8593b276e7151a5233a5d12614c2b62de98c2bf00f1ac334fa8c4fbc5d89fa3d"
     },
     {
       "path": "src/features/home/photos.css",
@@ -1037,7 +1073,7 @@
     },
     {
       "path": "src/features/home/RoomHome.tsx",
-      "sha256": "f93832adf7b27da9164977c6af7d5a82641910629a3b91bd8dffaf9e740100d0"
+      "sha256": "22e5affea43c73af1882ec83d421dfcd4615f12bf499f282d993fe9a2415b1f1"
     },
     {
       "path": "src/features/home/RoomPlayer.ts",
@@ -1049,7 +1085,7 @@
     },
     {
       "path": "src/features/home/RoomWorld.tsx",
-      "sha256": "311cdee3843f19707d454c56e79f452a116839ae71576f513809e6f9e3f695d3"
+      "sha256": "4963c6d3571d888be3f18163edcde4174c1186d4aa4d55cfe984773488c481fc"
     },
     {
       "path": "src/features/home/SeasonalExterior.ts",
@@ -1104,8 +1140,16 @@
       "sha256": "db64bf26f6302b04461f139cff325edd14c2c6f55afa307d87c26cc5f33946b9"
     },
     {
+      "path": "src/features/settings/ai-settings.css",
+      "sha256": "0410d5975cffea4c3d6870fa7e7ecd8fba16f5fc0cb5e537674f22b5adc4d995"
+    },
+    {
+      "path": "src/features/settings/AISettings.tsx",
+      "sha256": "b90d0da07bf7ddf5876f88850fe2622f98da7ef8c7300f57cdd455c0860f055f"
+    },
+    {
       "path": "src/features/settings/SettingsPage.tsx",
-      "sha256": "976b9777026c5c4c76e4a0ab3746507c192df4a943036977209f5e4332fee7cd"
+      "sha256": "af990cb84fb5c3a0d498f175ab1a49b8be6f605f9a598897b1858866d47ac1d1"
     },
     {
       "path": "src/features/shop/ShopPanel.tsx",
@@ -1129,7 +1173,7 @@
     },
     {
       "path": "src/features/vision/VisionPanel.tsx",
-      "sha256": "d081338a99dfbab5ce2729c85c49a59be9006b17f51c0ef6a2b52eda8372db30"
+      "sha256": "8135f195408521bb03f2875e71245db5530a0006c3c46dc967c4d85ed4d0c48a"
     },
     {
       "path": "src/features/welcome/entry-scene.ts",
@@ -1169,7 +1213,7 @@
     },
     {
       "path": "src/i18n/index.ts",
-      "sha256": "7d2c0f938d53c64967d0efbe5c4cbdbaef879ced4991ec6a8fa007df562c03ec"
+      "sha256": "62c3d8aff8578966b8c42def936423891ae9902a070355a3158f04e6da4b4698"
     },
     {
       "path": "src/i18n/LanguageSwitcher.tsx",
@@ -1177,7 +1221,7 @@
     },
     {
       "path": "src/i18n/messages.json",
-      "sha256": "7624022e8fbe344f047737c1c7badbd44953361f329d84b9fed472890e7cb9f2"
+      "sha256": "ee6fcf4434cfe9950d30edf04c159f7c5cfb14b201689456ce38348ee6e3f0b0"
     },
     {
       "path": "src/main.tsx",
@@ -1217,7 +1261,7 @@
     },
     {
       "path": "src/storage/db.ts",
-      "sha256": "2090b32b02f082a641217d026a2e3650bd4565894b150569be8d0540a1540197"
+      "sha256": "b529803ca3003edfe61e8744402a3f669e53ac31d6de645e0e00976f1e13fd37"
     },
     {
       "path": "src/storage/migrate-room.ts",
