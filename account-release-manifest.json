@@ -1,7 +1,7 @@
 {
   "archive": "account-release.tar.gz",
-  "sha256": "b315f16dd8ced9dcd8f919db97deef975efe50210dee42bae41e09abc628055b",
-  "bytes": 21265589,
+  "sha256": "de55c973b68c39f45cf2a996c7fd335215b6f33abe964a256d147f3c416a6f56",
+  "bytes": 21267768,
   "files": [
     {
       "path": ".dockerignore",
@@ -17,7 +17,7 @@
     },
     {
       "path": "docs/account-setup.md",
-      "sha256": "d376147bed2ae7bf80fa59b751e940fd1b591bbb58ca2d22d8dbd3996f9208f0"
+      "sha256": "72b68c3e6ff7e7f00f1b38c37bc0df2a32f400833067d5b2bfd921875d48aae2"
     },
     {
       "path": "index.html",
@@ -25,7 +25,7 @@
     },
     {
       "path": "package.json",
-      "sha256": "58ec27c8a85dfa1885c239eba749d532f40dc102318b5fb95a2727a164d89a50"
+      "sha256": "baa10c8f4a6797d6a40c132496a32bb398dd00e8760fb5f075928158b2272584"
     },
     {
       "path": "playwright.config.ts",
@@ -1149,7 +1149,7 @@
     },
     {
       "path": "src/features/settings/SettingsPage.tsx",
-      "sha256": "aa92743303385249edb90e998dc1bf479cd5122ce0d48b0083a1541ed6795ceb"
+      "sha256": "eaaf8305860db5c1e7452dbbd2652387183472419403a31dd4e7488223bff81b"
     },
     {
       "path": "src/features/shop/ShopPanel.tsx",
@@ -1221,7 +1221,7 @@
     },
     {
       "path": "src/i18n/messages.json",
-      "sha256": "ee6fcf4434cfe9950d30edf04c159f7c5cfb14b201689456ce38348ee6e3f0b0"
+      "sha256": "a5140d64f1e8b6783d0778ebebccb5d8f3cd94452bd2166865ce774eb016af16"
     },
     {
       "path": "src/main.tsx",
