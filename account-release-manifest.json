@@ -1,7 +1,7 @@
 {
   "archive": "account-release.tar.gz",
-  "sha256": "b6756cfa5505c87f419d727f96a8b3691b0d8f8d97be864012a3153cc2d8f84d",
-  "bytes": 21132777,
+  "sha256": "a6f359d842edd705e452b36f6220add7fe017080c5e7a6c9f7c7ececf8814add",
+  "bytes": 21133510,
   "files": [
     {
       "path": ".dockerignore",
@@ -17,7 +17,7 @@
     },
     {
       "path": "docs/account-setup.md",
-      "sha256": "57d31f5e793f2ff04e20ec8add733a0674c4df364199720867420819fdfa2eb9"
+      "sha256": "5f1ec4b2263c9c71ce5086a1f01079ba450ac89204ed51f0cd0c4f3c9d95d427"
     },
     {
       "path": "index.html",
