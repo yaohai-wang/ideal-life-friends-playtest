@@ -1,0 +1,1247 @@
+{
+  "archive": "account-release.tar.gz",
+  "sha256": "b6756cfa5505c87f419d727f96a8b3691b0d8f8d97be864012a3153cc2d8f84d",
+  "bytes": 21132777,
+  "files": [
+    {
+      "path": ".dockerignore",
+      "sha256": "43f8d3f2dc3e052a568e0326184cf82a44854ae60a15a095f793a9da9e32ee39"
+    },
+    {
+      "path": ".env.example",
+      "sha256": "8b577e9a9581f66a03760094dd600ebc041806ed53c68b82f4dbfe7ddb48987a"
+    },
+    {
+      "path": "Dockerfile",
+      "sha256": "fa44725caf50fb0eb3cefe69690b9841b2cbd37a02f1fb610f31033dc328f46b"
+    },
+    {
+      "path": "docs/account-setup.md",
+      "sha256": "57d31f5e793f2ff04e20ec8add733a0674c4df364199720867420819fdfa2eb9"
+    },
+    {
+      "path": "index.html",
+      "sha256": "486ced9e55748a3cd1d1e21654cfdf36761d3f6ca7557156a7f3bf574fd8f505"
+    },
+    {
+      "path": "package.json",
+      "sha256": "dd7dd2f082b827ed31c54ca6bdfeeaccbec887b6249199a24bbb597f97c493d6"
+    },
+    {
+      "path": "playwright.config.ts",
+      "sha256": "74e033030a53fb364b84e66ce8757db98d7a29be9093ec3dac2c616251ac4fe2"
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "sha256": "8cf0fbff7aa0bd7ad92843a13501b6466f3930e55fddf6172d09a32d03d122a5"
+    },
+    {
+      "path": "pnpm-workspace.yaml",
+      "sha256": "ac02d96368617c760f093cfe61fdec64b6244007ab3553e0d6621f706f54a353"
+    },
+    {
+      "path": "public/characters/pixel-female-walk.png",
+      "sha256": "e832300a23c371b3af66b7da60dce8aa7d416c949123e393f103a3c4f74f2550"
+    },
+    {
+      "path": "public/characters/pixel-female.png",
+      "sha256": "87167e5c3fcb34bb885fa1d035811705bc6d5d5f954c7c65cce271c4b25b2d41"
+    },
+    {
+      "path": "public/characters/pixel-male-walk.png",
+      "sha256": "227bc93f088cb2964e7f9b2eccaf4f63ddd2ed839d7f69b8c02095ef07e7ab9b"
+    },
+    {
+      "path": "public/characters/pixel-male.png",
+      "sha256": "f00a308f1bfb50cc3a4aad8a11168438fda88551f6aacb7574a176e0bd346562"
+    },
+    {
+      "path": "public/examples/connection-future.jpg",
+      "sha256": "ec28fdb7984b800f2e5bf07b61e6c5c9bbab09681d7a196b6305aa07278cf40c"
+    },
+    {
+      "path": "public/examples/connection-pixel.png",
+      "sha256": "e14e861558db1151d3250d5083fb52e1f52b9c4836251e63d0bc20541cc944e1"
+    },
+    {
+      "path": "public/examples/health-future.jpg",
+      "sha256": "e29ac5690fc22adc863e53a9726c4a5e6f28c19b67a4b7a9b2170d85b8bc75e8"
+    },
+    {
+      "path": "public/examples/health-pixel.png",
+      "sha256": "0c0bf2e0061ba913427344613d3acac3fea3b2122fee70cace383e384e573f22"
+    },
+    {
+      "path": "public/examples/learning-future.jpg",
+      "sha256": "729ff5f258cb5236e32e3865374dc11bf85f34f012556e604f8040061937676b"
+    },
+    {
+      "path": "public/examples/learning-pixel.png",
+      "sha256": "fbfe82972563afe449b5f06ae60e1bd789f20ef5d8e6e0b8c213bd4d96b78154"
+    },
+    {
+      "path": "public/models/cottage-furniture.glb",
+      "sha256": "0956d6acb700e63c26f330e83b02e115fc049553fd78b60e0e919c0f26c0f7b3"
+    },
+    {
+      "path": "public/models/index.html",
+      "sha256": "e4e652d0131afea105bb713c150ea41d6bdb726fe0e393d05999dd679c6d69f5"
+    },
+    {
+      "path": "public/models/previews/bed.png",
+      "sha256": "31069ab109a7f1c305c7538a8d6abe6eb4e3d21392ce6e652e47b1832c220c63"
+    },
+    {
+      "path": "public/models/previews/bookshelf.png",
+      "sha256": "51ffe81ee5e0231801a0265f280a90860c58a23c796eedd1b03e156463854d2a"
+    },
+    {
+      "path": "public/models/previews/cabinet.png",
+      "sha256": "1986d3fa64f7e8c0ee44d50ea6eb9e0e26ba63bf683b01fdc74f4c33da648291"
+    },
+    {
+      "path": "public/models/previews/cactus.png",
+      "sha256": "9870e2e2c8daf77967bee9c500c61b711d21467f663662be680914729c0404ce"
+    },
+    {
+      "path": "public/models/previews/chair.png",
+      "sha256": "941ae2901b55c2cf6383f0e3da02e9e6feafd21526568f7fb3d7658510ccdd53"
+    },
+    {
+      "path": "public/models/previews/clock.png",
+      "sha256": "26a537b26a45bd20d7bbb0f6d168beb1e1583c7aa131e829f0075af92819d285"
+    },
+    {
+      "path": "public/models/previews/cottage-aquarium.png",
+      "sha256": "55b5a37adb55f50687bfa0a2dd6c05f799766763d25fe551ef9dcf7e118349d3"
+    },
+    {
+      "path": "public/models/previews/cottage-arcade.png",
+      "sha256": "1dbe396faf7ed50315a653124bf5e6a5cc745121a196bb5402ba017177cffa7c"
+    },
+    {
+      "path": "public/models/previews/cottage-armchair-blue.png",
+      "sha256": "d1dbf1909bce33ac30e1e769770763a406a65d06fac36d60b54f4d42fca74b5d"
+    },
+    {
+      "path": "public/models/previews/cottage-armchair-cream.png",
+      "sha256": "dd83d7e58a10cc70c46f7559e9c129ad3622e2c86c248f53fe29213fa405f847"
+    },
+    {
+      "path": "public/models/previews/cottage-armchair-olive.png",
+      "sha256": "6463f46c1fcf6c05c7e644d8c5340458342ba3aa87a6af75833477cb3aaf6ba4"
+    },
+    {
+      "path": "public/models/previews/cottage-armchair-rust.png",
+      "sha256": "07077caca09c0b4e40d52c42646567eeaa83a38ff0e48b6cbfe0be05ffc4cd74"
+    },
+    {
+      "path": "public/models/previews/cottage-bamboo.png",
+      "sha256": "d8a9177c26a75f49f1892bce8ef62e39390f0db439e0507319136e98841e22a9"
+    },
+    {
+      "path": "public/models/previews/cottage-banker-lamp.png",
+      "sha256": "bc8af9f78a3a361391290e9941cc0fd28f4d77cd59c8c593572d1b9c51a702e2"
+    },
+    {
+      "path": "public/models/previews/cottage-bar.png",
+      "sha256": "b9acbf62fd85a22d018274577b9825dce7decdf9001c9b2eefb44a38768cce3b"
+    },
+    {
+      "path": "public/models/previews/cottage-barstool-olive.png",
+      "sha256": "9de5cd7a7a5b203d4cf1b0c266df4623e29094c8eebb7529b2d274fdead9384e"
+    },
+    {
+      "path": "public/models/previews/cottage-barstool-rust.png",
+      "sha256": "11723bb772a8112a51abdfd97fa85fc9a1da6b53e3ff6afbea8cd49fa2012770"
+    },
+    {
+      "path": "public/models/previews/cottage-basket.png",
+      "sha256": "596cc5673ddc4434e2c9378821a5f2b693b6ec1a0a2da73ef301e80b68e7891b"
+    },
+    {
+      "path": "public/models/previews/cottage-bath-basin-pedestal.png",
+      "sha256": "931b74ff389b70c923e0e0d7f3af94b68351a0a78a6c68aac92d10d804d918ca"
+    },
+    {
+      "path": "public/models/previews/cottage-bath-bin.png",
+      "sha256": "d42e3f9e2f72f838fbb9028e19f6270affd89ed9ce5ce5b93becbbf785f4bf3b"
+    },
+    {
+      "path": "public/models/previews/cottage-bath-brush.png",
+      "sha256": "4835a72c4f360a1f8af4cf81bd2281d116a93c40a4651e1e50d276c92c1f5c65"
+    },
+    {
+      "path": "public/models/previews/cottage-bath-mirror.png",
+      "sha256": "9b115afdc6de791e54c5b2b1f212e57f44ceea1dce8426dd474ee3d5c5edaad8"
+    },
+    {
+      "path": "public/models/previews/cottage-bath-niche.png",
+      "sha256": "bd49625ed7f76b81d90087eaaaf4112ed9e6dbbd36ae50c26773471bef14a16b"
+    },
+    {
+      "path": "public/models/previews/cottage-bath-paper-holder.png",
+      "sha256": "9bcf29c7c57e75167b08b3f8bc6b43d294fe2ba9a7984e593bb7f2ac89d12146"
+    },
+    {
+      "path": "public/models/previews/cottage-bath-shelves.png",
+      "sha256": "9b766793737f982d2349a42fc4da8015ada6e2c1a0ad519121f688188e8fb804"
+    },
+    {
+      "path": "public/models/previews/cottage-bath-shower.png",
+      "sha256": "305ff5210088b695257ad3ab1ea9570c904567e9371a12ec8592475e021c528b"
+    },
+    {
+      "path": "public/models/previews/cottage-bath-side-cabinet.png",
+      "sha256": "34320baf130a9c9568ccb8a9e35e9fc32151e1f620bb4ece6ce693f38a55ab87"
+    },
+    {
+      "path": "public/models/previews/cottage-bath-squat-toilet.png",
+      "sha256": "76ceb8da2fe020fc400536cdbf3639950b34425ec2b9e6f69c2585beafd335a8"
+    },
+    {
+      "path": "public/models/previews/cottage-bath-tall-cabinet.png",
+      "sha256": "5d0f0275697122e14c51af9518ef4a332a1ec8bd6411e326f2df055f59879eae"
+    },
+    {
+      "path": "public/models/previews/cottage-bath-toilet.png",
+      "sha256": "357baa6b6b77c94123150d3b80a87b20c93333b1cd5c8f66f92446556fae76d5"
+    },
+    {
+      "path": "public/models/previews/cottage-bath-towel-rack.png",
+      "sha256": "927ef44cc6ba99d9da6e8b404b6a4c0458662a27361a906ab81b4d47cd7105df"
+    },
+    {
+      "path": "public/models/previews/cottage-bath-tub.png",
+      "sha256": "db937400c3f9c56e2b775ab8126b528d8d11978ba9e922682f3f3021aef85ce0"
+    },
+    {
+      "path": "public/models/previews/cottage-bath-vanity-floating.png",
+      "sha256": "8e04a2508a01766135bb42765d02bff0073b783f7fb47ac20114a3a17701d582"
+    },
+    {
+      "path": "public/models/previews/cottage-bath-vanity-floor.png",
+      "sha256": "8f33d709c6a762ccf9eb58ba9afb6dce4e2543e92b6010728d417a98019de07c"
+    },
+    {
+      "path": "public/models/previews/cottage-bath-wall-cabinet.png",
+      "sha256": "8659a8fd5756e5c038540c2e7f497adc240b995af3d5d75b8544b0d9617f4146"
+    },
+    {
+      "path": "public/models/previews/cottage-bed-cream.png",
+      "sha256": "e6333bb8d71b3c6da3d545c442434419411fde6d36961f5c7fc720e1bec8f33f"
+    },
+    {
+      "path": "public/models/previews/cottage-bed-double.png",
+      "sha256": "8d257b818c66230e0e418d94cf55b117222c009cf5c2de60568671c8cb476222"
+    },
+    {
+      "path": "public/models/previews/cottage-bed-olive.png",
+      "sha256": "3b497b088bf4d64491aeea0806cb067575c7c2acdb9ee7e92e685cbbf3c8e3ff"
+    },
+    {
+      "path": "public/models/previews/cottage-bed-pink.png",
+      "sha256": "05386f216da2e510f37e873e276624d67df4cf8f2cd958a42c0ab399fb99a6b2"
+    },
+    {
+      "path": "public/models/previews/cottage-bed-star.png",
+      "sha256": "fe6a6fc4dfe4b8e85f43a1ba6221e3c2f8ebf0d564eaec2d8fd910de5e36c65a"
+    },
+    {
+      "path": "public/models/previews/cottage-bench.png",
+      "sha256": "23f903a3e4547c79d02640961f4ff9585ae8c9c03039958e9ba4ba2f255af3a6"
+    },
+    {
+      "path": "public/models/previews/cottage-bonsai.png",
+      "sha256": "19c871cd9c1d2d50b43d1f71a33e59408af632c63ec26bc608804d6c4eaf4cd7"
+    },
+    {
+      "path": "public/models/previews/cottage-bookcase.png",
+      "sha256": "697d6adeaaba0b2ebb09a3800f4969f659e18d53ea2754f4c373b6be00f7c79f"
+    },
+    {
+      "path": "public/models/previews/cottage-booth.png",
+      "sha256": "69e1a053db87b0f980d5731bcc6873265f7d1a6f8546cc93b106b1b076e26550"
+    },
+    {
+      "path": "public/models/previews/cottage-brick-fireplace.png",
+      "sha256": "512dc05dc1e962f572dbb43f5ee0e4215c7cf148514be6158dfd1a9f413e30d5"
+    },
+    {
+      "path": "public/models/previews/cottage-bunk.png",
+      "sha256": "5e52ebf6a52e90f1c02b3faf14d92f503673c330973da5edb062ce0b5c8504d3"
+    },
+    {
+      "path": "public/models/previews/cottage-cabinet.png",
+      "sha256": "1986d3fa64f7e8c0ee44d50ea6eb9e0e26ba63bf683b01fdc74f4c33da648291"
+    },
+    {
+      "path": "public/models/previews/cottage-cake-case.png",
+      "sha256": "b9bb54d9570977cbf892c5d8f38d30ff761739316b16f2e46c13e1766c205458"
+    },
+    {
+      "path": "public/models/previews/cottage-chair-blue.png",
+      "sha256": "536691e2b88d37a773dcceebe7f54b195e47ced20af71e3b9f4ebfa739191253"
+    },
+    {
+      "path": "public/models/previews/cottage-chair-slat.png",
+      "sha256": "d0c21c7e578d01fa32b4a303149588871659e6b319d4b0ac8bcd85df29851605"
+    },
+    {
+      "path": "public/models/previews/cottage-checkout.png",
+      "sha256": "c84d0151efea069906a662dfe747e62db9181e461d884610af2a390a31642610"
+    },
+    {
+      "path": "public/models/previews/cottage-chest.png",
+      "sha256": "7001c242a195a1e87ea42a4911d85db462475e18776b6c9a90becd69ab90b404"
+    },
+    {
+      "path": "public/models/previews/cottage-clock.png",
+      "sha256": "26a537b26a45bd20d7bbb0f6d168beb1e1583c7aa131e829f0075af92819d285"
+    },
+    {
+      "path": "public/models/previews/cottage-coat-rack.png",
+      "sha256": "a0c68bea3f179cc9651904963c185aae3db1b29b32acc43ab1719c5f703b8b3c"
+    },
+    {
+      "path": "public/models/previews/cottage-coffee-bar.png",
+      "sha256": "fd654aa2f37de4b092827f415eeabeecb9a916b1186314c4de36189ef10b55f4"
+    },
+    {
+      "path": "public/models/previews/cottage-coffee-table.png",
+      "sha256": "22a2f32ab7b1ac9908e893244819f4b610a07ca43c433796dc5044b55d968054"
+    },
+    {
+      "path": "public/models/previews/cottage-computer-desk.png",
+      "sha256": "eacd5026660136766ace95b5dc5d12cc26967e526c5221a006cbed213c832036"
+    },
+    {
+      "path": "public/models/previews/cottage-corner-sofa.png",
+      "sha256": "bed3546d414532418f89aefe44d754a15c141d21fb3c4a89cc0b427df0cd419a"
+    },
+    {
+      "path": "public/models/previews/cottage-deck-green.png",
+      "sha256": "1c4a0bb00aa98ac11d23e81fe123b8d29329b58f1cc102754304ae034bd47f54"
+    },
+    {
+      "path": "public/models/previews/cottage-deck-stripe.png",
+      "sha256": "cc82fce70d3fee7d7e9e013fec30a0e8d6fba9053860048110bd471590a95a39"
+    },
+    {
+      "path": "public/models/previews/cottage-deli-case.png",
+      "sha256": "8118d56159339564183a123183fe5cf96e4a27cace9218ed94325b778e38f66b"
+    },
+    {
+      "path": "public/models/previews/cottage-dining-table.png",
+      "sha256": "055191fccf87f75e56292021f588b52462c7c2349eef6ce5c2406f358500c55d"
+    },
+    {
+      "path": "public/models/previews/cottage-director.png",
+      "sha256": "213a10efb6c0eedbc526dc854450469710b5941cfe8e3d1728670e363ec37eb0"
+    },
+    {
+      "path": "public/models/previews/cottage-drafting-table.png",
+      "sha256": "cbbc177e7d23a4b1fd8e1bcc70ecf9a6a38e57007c99c384c2440d177b67f040"
+    },
+    {
+      "path": "public/models/previews/cottage-drawers.png",
+      "sha256": "bb0776467faac2166deb4fc788adb9330febf40cd2ad1bf302adfda1e012992a"
+    },
+    {
+      "path": "public/models/previews/cottage-drink-fridge.png",
+      "sha256": "807f25cce6a45837ffbe7d8e574e89600306f044f9b476b99973d5b627519e5e"
+    },
+    {
+      "path": "public/models/previews/cottage-dryer.png",
+      "sha256": "ab20a7d7e837305dd7c3d128a10788c39cb98e0de28ab60a5859ba983fde9b70"
+    },
+    {
+      "path": "public/models/previews/cottage-flowers-orange.png",
+      "sha256": "b1bc28fb8f91d84787fb3200a9cc0aeba3583085c46fde508a52dc7dd8148d76"
+    },
+    {
+      "path": "public/models/previews/cottage-flowers-purple.png",
+      "sha256": "9bed2b491e4098bc60f67262bddc87e15798da69521bd6e98bd3eb4f22881bc3"
+    },
+    {
+      "path": "public/models/previews/cottage-fountain.png",
+      "sha256": "8b11d5ecdbd9cb2930389399f9f89630cbc289580222cc7ef19c71cc488ce4ce"
+    },
+    {
+      "path": "public/models/previews/cottage-fridge.png",
+      "sha256": "fc801305fd522b3f463436206d1e964dff68453f0c62082bf1048f5b4434e779"
+    },
+    {
+      "path": "public/models/previews/cottage-gingham-table.png",
+      "sha256": "15e43e53bfd32273b9f2cc0451bec53687ea603a59372d25c0f90d305cfab044"
+    },
+    {
+      "path": "public/models/previews/cottage-glass-cabinet.png",
+      "sha256": "80934b993a23cb5d00bfff5d85809d695415ec8666b1f9a17652488a7ed88c78"
+    },
+    {
+      "path": "public/models/previews/cottage-hedge.png",
+      "sha256": "dcd9717a204922fef9a60b9fdcf437d986f06b1cf86d41e9d252e76e75f86192"
+    },
+    {
+      "path": "public/models/previews/cottage-lantern.png",
+      "sha256": "688bccf5f933338ecb7c7d11aa00101d141473a5c004b4d868ce994f4d2316d7"
+    },
+    {
+      "path": "public/models/previews/cottage-laundry-basket.png",
+      "sha256": "cb9933873bd08c7570b1e6799129bb1426b069482f504ea36267a360b959ae70"
+    },
+    {
+      "path": "public/models/previews/cottage-laundry-tower.png",
+      "sha256": "f9509c35eebb44e43d84193c142f02f3a5469a106a7950630e5abe6c7790c0ec"
+    },
+    {
+      "path": "public/models/previews/cottage-low-bookcase.png",
+      "sha256": "8a70df6f0f6bd92e00ae2a949e530bd974a901309a6d2a6245d8e20268865a09"
+    },
+    {
+      "path": "public/models/previews/cottage-metal-shelf.png",
+      "sha256": "e082880aff1540a405a90499f3db3a552018a44ed8d90f7fdfe4a50efc6b7436"
+    },
+    {
+      "path": "public/models/previews/cottage-mirror.png",
+      "sha256": "4a5cabfa2401153f07e53d6e1c726c8c5a0476dce274908f5e0f2024c04046f8"
+    },
+    {
+      "path": "public/models/previews/cottage-nightstand-plant.png",
+      "sha256": "78529f3b42a94d31170af31daac7f94edf07ce924d8ebc6dca24385d21a4720b"
+    },
+    {
+      "path": "public/models/previews/cottage-nightstand.png",
+      "sha256": "5de33817c3f0e0d5816fb2152452f7d360c8b91ceac1a5cbb1bb6528e957e9c7"
+    },
+    {
+      "path": "public/models/previews/cottage-office-chair.png",
+      "sha256": "4e65fac54a5da3d74e4d898a682f25e4aa3a64506fbb5496863dd4c9dc5053ed"
+    },
+    {
+      "path": "public/models/previews/cottage-open-wardrobe.png",
+      "sha256": "a194408509cb96051b2b8d41f3e892d543a173f525a3977b29a03686d6caf064"
+    },
+    {
+      "path": "public/models/previews/cottage-painting.png",
+      "sha256": "f3136eb1da811da334ef5b0a358f47cb31616fcce5df6577a972c5900d534374"
+    },
+    {
+      "path": "public/models/previews/cottage-palm.png",
+      "sha256": "dd6d7f2d1dc1402c547e09bef23aed54fe67738730fd84fcbe80b77226788e63"
+    },
+    {
+      "path": "public/models/previews/cottage-pantry.png",
+      "sha256": "58d1c6487acf0e1afa935faf8f56f9c7a956bc347196525cfcb6a01402fcdece"
+    },
+    {
+      "path": "public/models/previews/cottage-paper-lamp.png",
+      "sha256": "52f8de5b82b4362a64f5a541fb427aa8230866d3d1324bb05653e49ba166aba0"
+    },
+    {
+      "path": "public/models/previews/cottage-pizza-oven.png",
+      "sha256": "e596e1ad4f9af4eef0b935a8490c330a399a091cd4aab8bdcb8cdcd62d6a387e"
+    },
+    {
+      "path": "public/models/previews/cottage-plant-stand.png",
+      "sha256": "144c9cae817f9044b83d276dd3297106a3de528be2183d5fde23b6d7bf94e582"
+    },
+    {
+      "path": "public/models/previews/cottage-planter.png",
+      "sha256": "4e696803e24539d4accab7da63bc5d1d038c1b5f2df1f0b81d1048d9948de6b8"
+    },
+    {
+      "path": "public/models/previews/cottage-pouf-blue.png",
+      "sha256": "9757362d0c4258886a3aa0b68f5b539aa3f32e96e7a5e6c96d77d776930bd97b"
+    },
+    {
+      "path": "public/models/previews/cottage-pouf-rattan.png",
+      "sha256": "b7f53f5653ce8fbee1764cba389f744b2d5dd373d8b59c34098c7d5450369943"
+    },
+    {
+      "path": "public/models/previews/cottage-prep-counter.png",
+      "sha256": "502017315a3922ca6967ab1788e212998688d568254138c992a9f614e8d2ed59"
+    },
+    {
+      "path": "public/models/previews/cottage-rattan-chair.png",
+      "sha256": "d4ec4749f3ff40a0cbad7415efb03c22fd56ac8fa9c5d610d4236bf99a5d48cf"
+    },
+    {
+      "path": "public/models/previews/cottage-round-rug.png",
+      "sha256": "3c9ad883d78e3620d80def7e49673a3f31fb0213facdb1f5056254f9d699ae30"
+    },
+    {
+      "path": "public/models/previews/cottage-round-table.png",
+      "sha256": "e4096acbaeac6080f7ce2cd5b0c3ea4f5a88325117443ed8f472ff7328e1093a"
+    },
+    {
+      "path": "public/models/previews/cottage-rug-blue.png",
+      "sha256": "9b84a472abb5b22876b3eb729e015103e0ec86b475e912359b578d700b80d6f0"
+    },
+    {
+      "path": "public/models/previews/cottage-rug-olive.png",
+      "sha256": "1267aa571470e10df662039470c2553d5e02b1805bc9f8d42c2a330355cb7126"
+    },
+    {
+      "path": "public/models/previews/cottage-rug-red.png",
+      "sha256": "e0d2ce0345c64839f5555f0aa96d52bbaccf5f344569ff291825f5c93835e8a9"
+    },
+    {
+      "path": "public/models/previews/cottage-screen-green.png",
+      "sha256": "e2b2fcf830902cae2736d5276db417ec5970e28b82b61107b618d096e522c5b8"
+    },
+    {
+      "path": "public/models/previews/cottage-screen.png",
+      "sha256": "ea5966171a0a0ecb6165aa63593e0db4a23d8b5d78cec88f9497ae1e492cf2d6"
+    },
+    {
+      "path": "public/models/previews/cottage-sewing-table.png",
+      "sha256": "8a621b21c4223196583ff9ed3f78d1c287af4dac71d66765232737463ef410a8"
+    },
+    {
+      "path": "public/models/previews/cottage-sink.png",
+      "sha256": "fea9fee63c4b0bef8b7caa2b3a19a177dbd2931c4c628988a5b151b8f0ff6a39"
+    },
+    {
+      "path": "public/models/previews/cottage-sofa-blue.png",
+      "sha256": "660d9fb6ee77509d3105abd194987bee27f4d729e09244fbfc2e3a70b7d1f0d3"
+    },
+    {
+      "path": "public/models/previews/cottage-sofa-cream.png",
+      "sha256": "d33539d97e261a695101dce79426251f98fc404697d056857c817fe9437fd2c4"
+    },
+    {
+      "path": "public/models/previews/cottage-sofa-leather.png",
+      "sha256": "ed8b991050209ab610295a1d7ecb48e4c0ff69957c986f973dcba215a675f9fd"
+    },
+    {
+      "path": "public/models/previews/cottage-sofa-olive.png",
+      "sha256": "ef672a20cb709e7f0b87273344deecf20e79a64dcdbf68af37b38176fefa100a"
+    },
+    {
+      "path": "public/models/previews/cottage-sofa-red.png",
+      "sha256": "fc58484cdcfe0d5504395b9c506112e120ce62d28e295d9f69e957ec69837b5a"
+    },
+    {
+      "path": "public/models/previews/cottage-stool-oak.png",
+      "sha256": "2b6347a219672c928e59bed3dacd786f841a5c2b121a32f89bc6acf076024558"
+    },
+    {
+      "path": "public/models/previews/cottage-stool-olive.png",
+      "sha256": "472b602121a6ef2d34abfbef500978e2137aafbd602dbe04fedec180d861d3ff"
+    },
+    {
+      "path": "public/models/previews/cottage-stool-rust.png",
+      "sha256": "d26ab91d7f067667dac871854a83f664954d761869b9f8ad5d70d92633d4dde2"
+    },
+    {
+      "path": "public/models/previews/cottage-stove.png",
+      "sha256": "63fa015aac33a37f2289f7d3ec601914daa75a4cfff9f7de4f4d4d1d0739cefb"
+    },
+    {
+      "path": "public/models/previews/cottage-tall-drawers.png",
+      "sha256": "338ee9d7b31f833dabb184077b7ab71ed6f3384b45ebefd225f8c3e7760d49e9"
+    },
+    {
+      "path": "public/models/previews/cottage-tatami.png",
+      "sha256": "b54a558041df51def65787e1a93dbf32aecc4fb928d1983a7aaeeb372c512982"
+    },
+    {
+      "path": "public/models/previews/cottage-tool-bench.png",
+      "sha256": "36f453baa97297275f48b9a679222597cdedd70c30c45dc4bc48db85c3c32f64"
+    },
+    {
+      "path": "public/models/previews/cottage-trolley.png",
+      "sha256": "8b89843ff54a7e5671adb99ba074ea000070ee3ec14d8e6f3f5e786c5bf451e4"
+    },
+    {
+      "path": "public/models/previews/cottage-vanity.png",
+      "sha256": "ea9413a9b64dfd405e46b1a1a95a920bc02d2f67fb953d7644c2efb0a170ee06"
+    },
+    {
+      "path": "public/models/previews/cottage-vase-blue.png",
+      "sha256": "43a89916410ab76cd1f3bc875af59c858c32f2bbb439da0e64d6501c9aa94855"
+    },
+    {
+      "path": "public/models/previews/cottage-vase-green.png",
+      "sha256": "5348d08ea70e50455a69b6209d6af5695a5508e84eaa5a6c25c691881d9a6b41"
+    },
+    {
+      "path": "public/models/previews/cottage-wardrobe.png",
+      "sha256": "99aa9566f53cca2d1063ebc7304f2fb912ae09f4fee34e187ec19e135638fbe1"
+    },
+    {
+      "path": "public/models/previews/cottage-washer-front.png",
+      "sha256": "a5b183717af511abd063a8c52de62990f51e35febc46133a080b7c9f693ae08a"
+    },
+    {
+      "path": "public/models/previews/cottage-washer-top.png",
+      "sha256": "a2da6c30fea6d832e156e9af84d1ffa36ba1c73b49a0989c0a52b044bad48f2c"
+    },
+    {
+      "path": "public/models/previews/cottage-wine-rack.png",
+      "sha256": "c67d0bfb38d1427e8d4dca5804dc54c3e40a8879f417f91b41d17f3bbf2200fe"
+    },
+    {
+      "path": "public/models/previews/cottage-writing-desk.png",
+      "sha256": "9e3edf439851284b7999b5f3c825dba83a6eff62feffd6263f94654a852b0e99"
+    },
+    {
+      "path": "public/models/previews/cushion.png",
+      "sha256": "0523b635cadd50bd43372f9a7c1e2624cf6e61cca8e086b329f2169500480c0f"
+    },
+    {
+      "path": "public/models/previews/desk.png",
+      "sha256": "9e3edf439851284b7999b5f3c825dba83a6eff62feffd6263f94654a852b0e99"
+    },
+    {
+      "path": "public/models/previews/fern.png",
+      "sha256": "a6d50818c801757554c39c7cb74bb452f95b2a7eee07956af5e96b835b7495c9"
+    },
+    {
+      "path": "public/models/previews/flower.png",
+      "sha256": "90464bfb8f1788a3cbaec9b873ed5c2f3d55fef1e4ebfaade999027d492598ea"
+    },
+    {
+      "path": "public/models/previews/lamp.png",
+      "sha256": "83e474784868655a14481794094842b8d3f8b8e8d9e9174bafdc3f4239219239"
+    },
+    {
+      "path": "public/models/previews/monstera.png",
+      "sha256": "dd6d7f2d1dc1402c547e09bef23aed54fe67738730fd84fcbe80b77226788e63"
+    },
+    {
+      "path": "public/models/previews/painting.png",
+      "sha256": "f3136eb1da811da334ef5b0a358f47cb31616fcce5df6577a972c5900d534374"
+    },
+    {
+      "path": "public/models/previews/rug.png",
+      "sha256": "186716dae6759a90a2a51fc950183afdbdef1caf3adb05f60ad66bcd40607765"
+    },
+    {
+      "path": "public/models/previews/sofa.png",
+      "sha256": "6e1aeb8ef1e4fe81851aca8f9f15bc72b096af976ea213b1431403ac0afe6507"
+    },
+    {
+      "path": "public/models/previews/station-archive.png",
+      "sha256": "49f986d7f8bf6dc47a4f4920d3f128ad434aa2e3925d046878ba86272cab594f"
+    },
+    {
+      "path": "public/models/previews/station-future.png",
+      "sha256": "84ca8782c7015b42633076d35032790634311150e54b82d0d124d64322853b52"
+    },
+    {
+      "path": "public/models/previews/station-gallery.png",
+      "sha256": "142062c5aa0c2beafc6dd8fea6a66cb107579d36219464de9196c3c1a9c23f89"
+    },
+    {
+      "path": "public/models/previews/station-journal.png",
+      "sha256": "8970fad62b0a2f7f40c022d09a4c8203708ba9a15f1e8b213573d6ff3276943f"
+    },
+    {
+      "path": "public/models/previews/station-shop.png",
+      "sha256": "03fd37076e632e2dc5f7f29cc106704c8cbc9acda69d6a77454153ea7dad3d9d"
+    },
+    {
+      "path": "public/models/previews/station-vision.png",
+      "sha256": "1d3a88e1d83e5d0f60b0eea5b68a811932c00766eb0b00ad6a6f3f361bf180a4"
+    },
+    {
+      "path": "public/models/previews/station-wallet.png",
+      "sha256": "19b67ce250a1c20f582c17e4d19d3adc02be9903b067ea075977cc24daca7c77"
+    },
+    {
+      "path": "public/models/previews/table.png",
+      "sha256": "216e19578a2641c8aadc89e48dfdd729870f3ee61ebc6186c20a9f9f2c6fde7e"
+    },
+    {
+      "path": "public/welcome/cottage-interior-v3.png",
+      "sha256": "f8770bdaab38b268907599ea690523cde46dc82f6f621b7348919ab453790143"
+    },
+    {
+      "path": "public/welcome/garden-world-v3.png",
+      "sha256": "02292a2133a20b8c063874b4506d84ae648f0291706a87573f3bdfbf4ae44eff"
+    },
+    {
+      "path": "public/welcome/gardener-sprites-v3.png",
+      "sha256": "ad51af093f684a5d49d97e92fff5ea8c23d48db8a5d6b05213283fe9743a32ac"
+    },
+    {
+      "path": "public/welcome/pixel-cottage-v1.png",
+      "sha256": "01f7600eb2e1a961089086435391c05d568b9e189f8a4d2c6ec61e22f3369db3"
+    },
+    {
+      "path": "public/welcome/pixel-landscape-v1.png",
+      "sha256": "b11d22c8cf515327b919c72fe39541d3fa82c253272054758d436c06f2ffffa4"
+    },
+    {
+      "path": "scripts/benchmark-room-frames-headed.mjs",
+      "sha256": "950fb139c8febecd1ce788a4ed068dd65d7fe3eb9ab2725e74736f85b643cb56"
+    },
+    {
+      "path": "scripts/benchmark-room-frames.mjs",
+      "sha256": "49b8235f91511752fce7a38d188b53f2de285316039f83831f08873a425746cc"
+    },
+    {
+      "path": "scripts/build-server.mjs",
+      "sha256": "edd0a90f25260a105b9120edf56903614365cf1d2ae023103ac0c1ef1d02fc33"
+    },
+    {
+      "path": "scripts/capture-character-turnaround.mjs",
+      "sha256": "8bbd4186a08903e05ee8da9a526e4747837c73a47a952f8892526a867cdd06cc"
+    },
+    {
+      "path": "scripts/capture-welcome-previews.mjs",
+      "sha256": "1f53d444a4306044bb0979021dc3fbe17178d1c846dccddad1dcec41cf14c925"
+    },
+    {
+      "path": "scripts/check-production.mjs",
+      "sha256": "aa54e76ce456cf1878303303b3a92139448fe932a5bbf62a30d395bb6f102e41"
+    },
+    {
+      "path": "scripts/container-entrypoint.sh",
+      "sha256": "cec5acb32600a9a91effb772c43a6878cf65dd5fa9590017af7eb1cc93bb9fcb"
+    },
+    {
+      "path": "scripts/export-cottage-furniture.ts",
+      "sha256": "1a70d4e9e148f7a257118e82a6d674742e661796366a7bd48eea1715d7c26b25"
+    },
+    {
+      "path": "scripts/generate-examples.mjs",
+      "sha256": "a31941ac81574a5cbc66e9fb56b4cbdaae1eb2f55cdce05aef352693a210af04"
+    },
+    {
+      "path": "scripts/prepare-account-release.mjs",
+      "sha256": "3b99f64e57a4373425d3b6661fdb97706552284a15a9d87962edf36fd113f019"
+    },
+    {
+      "path": "scripts/probe-headed-webgl.mjs",
+      "sha256": "e6fbc9e734bad290f55a8efbc93fbf752c474d300d48ef0bc88c471b80d98c9f"
+    },
+    {
+      "path": "scripts/render-furniture-previews.ts",
+      "sha256": "0835748a9dc20b6a63685d55a2b41ec04939e5d50a9e2ac73f60981698084cbc"
+    },
+    {
+      "path": "scripts/welcome-ui-audit.json",
+      "sha256": "e77fd9bfb067fd7a1bad8c3e14023e83c98345b4637a5f9cdf540ac738fad65d"
+    },
+    {
+      "path": "server/account.ts",
+      "sha256": "b0a8e8042c37f8dd8a2e5c0e3f8861b9f96a329f101742a1de2027a1b0498821"
+    },
+    {
+      "path": "server/ai.ts",
+      "sha256": "2b602771ca30afedfcf3702410b3ab95977963fc56b2a205e212d62c9431edd5"
+    },
+    {
+      "path": "server/app.ts",
+      "sha256": "85f6eaf501cd852ad3decf90ec604f836dcc873642aa72f602b7b9984a628a1d"
+    },
+    {
+      "path": "server/index.ts",
+      "sha256": "5078c46b860ea9d9c8ab8fba2553a345b06949a2caa92540c3bd870a778d0619"
+    },
+    {
+      "path": "server/life-ai.ts",
+      "sha256": "d0ff85bc18965384a7cd8c9a2611ac6de4e0ae404b6b7552af4d4fab473a7065"
+    },
+    {
+      "path": "server/operation-store.ts",
+      "sha256": "5acc5fd4d9724b219209738e2e5755ad4a8eb138d6d7e3fce8adb8e6ecfeef19"
+    },
+    {
+      "path": "server/request-locale.ts",
+      "sha256": "7caf2ed1701cf271c07138eed725cbae317b6189be282e7c97a7b591999d39c7"
+    },
+    {
+      "path": "src/account/account.css",
+      "sha256": "96a791150cd6ea7225b6372dca9c5918587e0688caba26e1c88a59ab4a51d89f"
+    },
+    {
+      "path": "src/account/AccountProvider.tsx",
+      "sha256": "947a66798e080482e0f894fa4134bb65ff88b53e1af716c622a6e8064021e810"
+    },
+    {
+      "path": "src/account/AccountSettings.tsx",
+      "sha256": "2f5d3dc3325af00a09a3dccf525cc5c9a18d68839c54dc235359dbfe63aebff5"
+    },
+    {
+      "path": "src/account/copy.ts",
+      "sha256": "1586e912521bd633ab9c22aea0c01fa8f66b131bb668ca5d33c9331df39e80ba"
+    },
+    {
+      "path": "src/account/http.ts",
+      "sha256": "ed1adeaf7671eafe8fa7ee3208fc43ae0a914cd574ce9c0e5640e14731a4431e"
+    },
+    {
+      "path": "src/account/snapshot.ts",
+      "sha256": "0504b5d936d50dc48e344ed89ec82d2253769b94dca3d9addce4d79dd947ba30"
+    },
+    {
+      "path": "src/account/sync.ts",
+      "sha256": "548d3de7103117daeabbe85c2f57f3d0c05dd30897a13f77c4bcac28825f770f"
+    },
+    {
+      "path": "src/ai/client.ts",
+      "sha256": "a66515080ec203a30316988d78d3a51a9bf7369b903dadc4238db991b97e299f"
+    },
+    {
+      "path": "src/ai/task-coordinator.ts",
+      "sha256": "deadec8a5cc37b01fefc1823c1cd5d9362c89a897ae17e218dde2c71c04951f9"
+    },
+    {
+      "path": "src/App.tsx",
+      "sha256": "ba8a5b23695aeff754a5c5f85a82bdb4b94666b1b348acb5f4762fb1e570a713"
+    },
+    {
+      "path": "src/components/ControlIcon.tsx",
+      "sha256": "af0539e114b781c9212e565efd5d1841e78bdbcdfd6c4cf23fdc1575d8d31225"
+    },
+    {
+      "path": "src/components/FirstUseTip.tsx",
+      "sha256": "a276c4c66d6227e5a394ab3cd4e19213ceda2c7fab6e98035c0a29c4b60336f6"
+    },
+    {
+      "path": "src/components/ModuleShell.tsx",
+      "sha256": "7726dc85b4603c6d14112fecf5e61fb3acde630ce7794b7c95e1c019e55c87c4"
+    },
+    {
+      "path": "src/config/bathroom-furniture.ts",
+      "sha256": "dd683b06f9fbf30bebff93b49175e4bbe9284d3249aa8964df04acb19e80f374"
+    },
+    {
+      "path": "src/config/catalog.ts",
+      "sha256": "026bc2495e38d618e4da410a20a41dc7e601dc7806108b55e3d3439bc76f2537"
+    },
+    {
+      "path": "src/config/cottage-furniture.ts",
+      "sha256": "e9ab044cc788716c51a26d8ebf30e47637970d941e26dcff3eaa6bc15c5f54b1"
+    },
+    {
+      "path": "src/domain/actions.ts",
+      "sha256": "716d5bdf5a3e8c995b0f7c955c2438454fe25c8613a8c2c39d1169c50ee7604d"
+    },
+    {
+      "path": "src/domain/ai-operations.ts",
+      "sha256": "bd7ea52cc0f9f2a31753bc6875937e3a1ccde218f54e6ac8e1df3d7465f3c8f4"
+    },
+    {
+      "path": "src/domain/backup.ts",
+      "sha256": "02b2852ab0e1475b923406dd2e03359420a38b5b6f1149da7f24c022a42558c5"
+    },
+    {
+      "path": "src/domain/chapters.ts",
+      "sha256": "a237342e02f291a2a3033b709832d31b17e5f9ef5b3d0922da56b3336fad6d6d"
+    },
+    {
+      "path": "src/domain/drafts.ts",
+      "sha256": "7739aa047fed2bcad2c3b6b2785eb2ce2acb401a1a93172937debfdcaf42827f"
+    },
+    {
+      "path": "src/domain/economy.ts",
+      "sha256": "648c995bf6a0030e8103196c4987d0c959e6ea64256af5d8a41d732fc43b577d"
+    },
+    {
+      "path": "src/domain/future.ts",
+      "sha256": "3afc84e792e08a8523f3e01a0f51f6845b641ba2f303d49df6c7d3f7fd711734"
+    },
+    {
+      "path": "src/domain/inspiration.ts",
+      "sha256": "7466fedc71bf17a88fe7f12559f9e6f77fea2ce10e4395c023903d2da8af050b"
+    },
+    {
+      "path": "src/domain/journal-corrections.ts",
+      "sha256": "a0de63be4f78e36218fd3f74b1ecc3cab97ad4d6fcbcd208d65f80c30b364bb1"
+    },
+    {
+      "path": "src/domain/journal-history.ts",
+      "sha256": "901d2c0562a6f3ba07fe091b26a1387cfb83a752adfec9059d94f7da6a8f5c6b"
+    },
+    {
+      "path": "src/domain/life-journal.ts",
+      "sha256": "b8e58e97e1796c1daa947feae7e18c1a92cdd9ed0d7b2b58df33fd258b33754c"
+    },
+    {
+      "path": "src/domain/life-schemas.ts",
+      "sha256": "fd44c54e2039542f8e02a43a8df004545f46ccefe60f4c999ed5819cf2cbfe07"
+    },
+    {
+      "path": "src/domain/photos.ts",
+      "sha256": "75eb2fd77fbdff3ce58b2ff157583d8099902a8e56d8b4566d7967f73353f847"
+    },
+    {
+      "path": "src/domain/planning.ts",
+      "sha256": "682bf19c5e89dcdac6062a6625d05c4ed059eb968cf5c7ae95faa4206fcab23d"
+    },
+    {
+      "path": "src/domain/pocket-wallet.ts",
+      "sha256": "2f407915c065dd032ae6dd49226a8b0834821ea60c588f4a81b43c4ec4493396"
+    },
+    {
+      "path": "src/domain/preferences.ts",
+      "sha256": "66c604f4a62062f0cc5e31309b4c097c9586d7bebe1ea0683b408530cb419cc2"
+    },
+    {
+      "path": "src/domain/room-analysis.ts",
+      "sha256": "2c8026601cace3a80071d42c743712765161943a4fc790c3e690fffc8fb150ee"
+    },
+    {
+      "path": "src/domain/room-change-plan.ts",
+      "sha256": "2e45397acb7a78cd82db605d84e851aea377e1ba7b93bd42af7426c0778d0517"
+    },
+    {
+      "path": "src/domain/room-completion.ts",
+      "sha256": "0ad31d81f2973af12a3da398de91d51af7b278e272f5f36bd9d6251dc7570a4b"
+    },
+    {
+      "path": "src/domain/room-edit.ts",
+      "sha256": "aef3363e8d16d6fde4c19e0a083602f24041b0b984ab3877fb97249425b33003"
+    },
+    {
+      "path": "src/domain/room-settings.ts",
+      "sha256": "1334e1ffac57c67312e062d0a87fe936603befe0668aaa8cdc8455bcfae4fdc8"
+    },
+    {
+      "path": "src/features/archive/ArchivePage.tsx",
+      "sha256": "bbcc3094da101fb6caf5694e98d0a5e40fa7b706254641a03048466c0a106027"
+    },
+    {
+      "path": "src/features/chapter/NewChapterWizard.tsx",
+      "sha256": "9ee16c0268b2c37c28b2c0b788cf675dbb14e19d66638119c8077c18818e55b2"
+    },
+    {
+      "path": "src/features/characters/character-state.ts",
+      "sha256": "54d983d41cde81dfeb567327008a656edd8f71d6ec3d9b38824c30fba74b4536"
+    },
+    {
+      "path": "src/features/characters/characters.css",
+      "sha256": "6141cb97f0f63d48ded49e2d32f445de943cd8ef3a5b2adb53975fb3d2c90889"
+    },
+    {
+      "path": "src/features/characters/PixelCharacter.tsx",
+      "sha256": "9430d8ac7b1b7d01e8ecbef20711f7ff65f64bb5ead207e789db567bd28171ca"
+    },
+    {
+      "path": "src/features/characters/PixelPerson.ts",
+      "sha256": "2991784aabeee77174b5e07120945dc2ccab29079e693ed8bf12e4d28256ec1f"
+    },
+    {
+      "path": "src/features/future/future.css",
+      "sha256": "cb506e92e931b5d68816c4bb85a1a7502c152c1dba62cf3ab71f51a58f836798"
+    },
+    {
+      "path": "src/features/future/FuturePage.tsx",
+      "sha256": "7ccecfc3ce7b3eca76154054da1e9893bc466b756e539058005495a8a996b973"
+    },
+    {
+      "path": "src/features/gallery/GalleryPage.tsx",
+      "sha256": "3b50a5f3d8d08bb1220fe64371887c5254f01aca4299e705caf8ae7157b2a68c"
+    },
+    {
+      "path": "src/features/home/BathroomModels.ts",
+      "sha256": "5bb94c730594ca4b53bafc1dbe1c511872ff59a7306b6819fe4c6dc36f48fa32"
+    },
+    {
+      "path": "src/features/home/cottage-theme.css",
+      "sha256": "0fa6e61ed5641a6c9978d22c8574b31a1f88364f4ec986e71a2508bd92279b7d"
+    },
+    {
+      "path": "src/features/home/furnish-workbench.css",
+      "sha256": "2346194dc4eb13fb3121b5e463273f47feaff7c1297ea725c4927f17e701cff6"
+    },
+    {
+      "path": "src/features/home/FurnishPanel.tsx",
+      "sha256": "15547539b9c9c4e83d33af92f0fe298f579ffcc502b5bf0679904af1a0fed18c"
+    },
+    {
+      "path": "src/features/home/furniture-drag.css",
+      "sha256": "c28d21c2ba967a71b0fd184a57891b1c7d9a3c70a6900d684bdf129c207dbcb9"
+    },
+    {
+      "path": "src/features/home/FurnitureModels.ts",
+      "sha256": "4cce51802d7f0d43961c1d0445c6739b3b50c785e3c782c3932271ff76b2d341"
+    },
+    {
+      "path": "src/features/home/FurniturePreview.tsx",
+      "sha256": "39fcdb4fdf2276030177dcc0721778ba43f89ddea489713f1baf2457f7e5d049"
+    },
+    {
+      "path": "src/features/home/home.css",
+      "sha256": "93e3efc80d85fb8fa061cfb8ada0259e1443e34dd725c16e60e938ed17be3b39"
+    },
+    {
+      "path": "src/features/home/house-planner.css",
+      "sha256": "11ea188f1e304832e4edfa66e187e6b4701816144a0763cd2a75cf5f0120dc33"
+    },
+    {
+      "path": "src/features/home/house-scene.css",
+      "sha256": "caa436cf85167ca13a6c2c74f54ee1334287b4b570e209180786e42b80e5d1d4"
+    },
+    {
+      "path": "src/features/home/HouseArchitecture.ts",
+      "sha256": "eb2e617e9947b893866e5ae925e9c09f120018781b07e88e18c219490a7921bb"
+    },
+    {
+      "path": "src/features/home/HouseFixturesEditor.tsx",
+      "sha256": "daeee780e4e6cb9bc2bcf11b3d7408429553450431d8ff443ae58b8b9bd6c9b9"
+    },
+    {
+      "path": "src/features/home/HousePlanEditor.tsx",
+      "sha256": "f0fa9ea82d03f0ec24b0e504c4b29d5bcb2290d44b78f9101861aa0982a0cf20"
+    },
+    {
+      "path": "src/features/home/PhotoPanel.tsx",
+      "sha256": "dd5767df314d9f35515e52de976da7a4ac5322445930a99fd8e7232d7d0f2f9f"
+    },
+    {
+      "path": "src/features/home/photos.css",
+      "sha256": "086b38f74d6aa8a0457712e47bafeaf941f895ec8d01e770e853f12035445933"
+    },
+    {
+      "path": "src/features/home/pixel-theme.css",
+      "sha256": "4ef13fbaa8dbca74fe1b52d1ca731bc552cbd81ca62d37155ea309caf0531fb0"
+    },
+    {
+      "path": "src/features/home/placement-preview.ts",
+      "sha256": "6bfd494e617805e36930cb330d3f262d827c6d131a95e5031f12b7b61fac3d02"
+    },
+    {
+      "path": "src/features/home/PlanPixelArt.tsx",
+      "sha256": "95b0426ca3ab45c31a3736f313422a5953db9480689df4acbd4a1bff8483f250"
+    },
+    {
+      "path": "src/features/home/pocket-wallet.css",
+      "sha256": "c341cd143942bede00a401b5554c89e5867006115a5157d229273c018f305159"
+    },
+    {
+      "path": "src/features/home/PocketWallet.tsx",
+      "sha256": "0fe63411b020a0c965bef20a131568e5c50135763f63e0f5eada862fc431a28e"
+    },
+    {
+      "path": "src/features/home/quiet-ui.css",
+      "sha256": "d9d386c2f72baecce0572e7ee8d79459e7f78264f5554d816e94b5b16063c6e6"
+    },
+    {
+      "path": "src/features/home/refined-ui.css",
+      "sha256": "f10f90f465b57bcf392a5a61dce5ca527e25712029b1ef2c0acd09359bc11c6f"
+    },
+    {
+      "path": "src/features/home/RegionMaterials.ts",
+      "sha256": "ebc45c4e046e6e7d6f7e238e801e8e91fe036d0da58a95aebe63d331ff85a0fd"
+    },
+    {
+      "path": "src/features/home/room-controls.css",
+      "sha256": "5d7ece67213b21f7c86acb0b9cd614d71ac9776d4602c8be9a3f17a970b30e23"
+    },
+    {
+      "path": "src/features/home/RoomHome.tsx",
+      "sha256": "f93832adf7b27da9164977c6af7d5a82641910629a3b91bd8dffaf9e740100d0"
+    },
+    {
+      "path": "src/features/home/RoomPlayer.ts",
+      "sha256": "43c8feb8dbae25efd7cd584b8ab4e4f6d256b816eead08082f749f7836b2e882"
+    },
+    {
+      "path": "src/features/home/RoomTextures.ts",
+      "sha256": "8f0e03ba7b5cd97b981dc707f43d7e0a81ac039f39fc593e86179dd30633c921"
+    },
+    {
+      "path": "src/features/home/RoomWorld.tsx",
+      "sha256": "311cdee3843f19707d454c56e79f452a116839ae71576f513809e6f9e3f695d3"
+    },
+    {
+      "path": "src/features/home/SeasonalExterior.ts",
+      "sha256": "bcd312dcc837ab0bac504c3b2717d02855208639f9aa6a42bbdfd78f54a22efc"
+    },
+    {
+      "path": "src/features/home/ShadowUpdateCache.ts",
+      "sha256": "c2991a243152d2017bcb100d087dc24206e5233700867e21bfe2ef0605542133"
+    },
+    {
+      "path": "src/features/home/SpaceMaterials.ts",
+      "sha256": "ba69542cec89bf2bf896f5576cdd259dd15c08f720c7d80d0d5bf1e8d3be9188"
+    },
+    {
+      "path": "src/features/home/StationModels.ts",
+      "sha256": "24f90039fa67ca18174c19a4244e2a3f8708384aeb734b411918a1c7ac50960e"
+    },
+    {
+      "path": "src/features/home/useFurnitureDrag.ts",
+      "sha256": "8c7e0b28e318fbde7b9c100597ceb5671aae12e1f471ec8d5797c0049f1554cf"
+    },
+    {
+      "path": "src/features/home/useRoomEditSession.ts",
+      "sha256": "4de896586c5e3a3e399e2cd0751df4db62c306ffdca29471112acfd838896d67"
+    },
+    {
+      "path": "src/features/home/wall-station-scene.ts",
+      "sha256": "1e32e6a862ad99f0e271fb2cfd286b7703fb2cc05f9dbbad274a091ae7f07bb3"
+    },
+    {
+      "path": "src/features/home/WallDoorEditor.tsx",
+      "sha256": "741e50634a384c53fecaad336cbfa415e72cc6b69e252cd51e3b1362f7709055"
+    },
+    {
+      "path": "src/features/home/window-scene-selection.ts",
+      "sha256": "61457127925dde5232a8f2e8ff867c0f3db0c1f47ea6f647dc9ec414bd9772b1"
+    },
+    {
+      "path": "src/features/journal/journal.css",
+      "sha256": "ea9e066fac1f8ee36c2da53c8ec0d0903025538675faaa267f04c87b7340c3ce"
+    },
+    {
+      "path": "src/features/journal/JournalPanel.tsx",
+      "sha256": "92978466838bf87e835944c68cc8e54f1455106ded98659472b9a533f397ae2f"
+    },
+    {
+      "path": "src/features/planning/GoalAnalysis.tsx",
+      "sha256": "ed5be27e6abd7944fb1646169509db023e7dc28895765469b57e524e6eb93109"
+    },
+    {
+      "path": "src/features/planning/PlanningPages.tsx",
+      "sha256": "db64bf26f6302b04461f139cff325edd14c2c6f55afa307d87c26cc5f33946b9"
+    },
+    {
+      "path": "src/features/settings/SettingsPage.tsx",
+      "sha256": "976b9777026c5c4c76e4a0ab3746507c192df4a943036977209f5e4332fee7cd"
+    },
+    {
+      "path": "src/features/shop/ShopPanel.tsx",
+      "sha256": "3c3dbadc709d86d8ba1d20bde116e8af10c643a76d318b4b566d52b3325c34f6"
+    },
+    {
+      "path": "src/features/space/SpacePage.tsx",
+      "sha256": "0c49de3bdd8a6231e5dd9425f1109c5f2cb3c1e0ee4d6622249dc70c44e55fe6"
+    },
+    {
+      "path": "src/features/vision/vision-checkpoint.ts",
+      "sha256": "8750454e63466002618638f1b41dc862f993732236e411c978e756cb9300fe6d"
+    },
+    {
+      "path": "src/features/vision/vision-draft.ts",
+      "sha256": "7f06db294090515db3a1deab186aeb4013758771380df28655c9f235a4c60b00"
+    },
+    {
+      "path": "src/features/vision/vision.css",
+      "sha256": "444fb8efd1bf711b96f28c43e34f2b7ea1a7908c4ae33b7d5ebc52565a7b1131"
+    },
+    {
+      "path": "src/features/vision/VisionPanel.tsx",
+      "sha256": "d081338a99dfbab5ce2729c85c49a59be9006b17f51c0ef6a2b52eda8372db30"
+    },
+    {
+      "path": "src/features/welcome/entry-scene.ts",
+      "sha256": "fb6e3bfc1e9900ee8523e283c7f1dc6b9f052ec58d04eed05e0eca568ef7022e"
+    },
+    {
+      "path": "src/features/welcome/HeroSprite.tsx",
+      "sha256": "26cede33546fbadf445a9e720683794f8299f29e15154752aae387ea9546d8bb"
+    },
+    {
+      "path": "src/features/welcome/scene-layout.ts",
+      "sha256": "fbc07ba6ca1c7d1e4dbb18b8af45bd6de0e135aaf1fc55907874ea5e75cb3bbb"
+    },
+    {
+      "path": "src/features/welcome/welcome.css",
+      "sha256": "c2e15929bc2409391ca7a7656f239fba78d459da4fec2ba2f98cadb979ff05aa"
+    },
+    {
+      "path": "src/features/welcome/WelcomePage.tsx",
+      "sha256": "98064d97c0fbacb04840a75ae91f8ad681a0618e2cb5c92565f1b63b380812f3"
+    },
+    {
+      "path": "src/features/welcome/WelcomeScene.tsx",
+      "sha256": "e348672adc4ec06b8986b30c32e3a483e990b6c19798df4cb47c5fd2f71b9d86"
+    },
+    {
+      "path": "src/hooks/useDialogFocus.ts",
+      "sha256": "f01ca1ddb188b21608bd94e6beca54b0699b8dbb701471d5e41006fb6b4faf3a"
+    },
+    {
+      "path": "src/hooks/useFirstUseHints.ts",
+      "sha256": "43b1585d501f62ad2be68296bed7a786ae3e7b343cea8743c251f5f217e7b0c4"
+    },
+    {
+      "path": "src/hooks/useModuleDraft.ts",
+      "sha256": "9616263f02665eddf2727972c22204820ca63e840bd2583be8b973d5b8cd94de"
+    },
+    {
+      "path": "src/i18n/index.ts",
+      "sha256": "7d2c0f938d53c64967d0efbe5c4cbdbaef879ced4991ec6a8fa007df562c03ec"
+    },
+    {
+      "path": "src/i18n/LanguageSwitcher.tsx",
+      "sha256": "4d1abcbdd3807e1e9aa6b3954dd85b958d6965e6a623d4c655e77bd15240835f"
+    },
+    {
+      "path": "src/i18n/messages.json",
+      "sha256": "7624022e8fbe344f047737c1c7badbd44953361f329d84b9fed472890e7cb9f2"
+    },
+    {
+      "path": "src/main.tsx",
+      "sha256": "d05b8d1d801d0fed316f11f0342c6cd8237d1c18cc0d7a57d33f5899e6a85c79"
+    },
+    {
+      "path": "src/room/draw.ts",
+      "sha256": "0f0ce4ffebc8bb5d7f56f02de2992080aa04d7162400458f50f0cfa63add9c6c"
+    },
+    {
+      "path": "src/room/furniture-interactions.ts",
+      "sha256": "390b0b0b4288d681abe5771057a5ffb53ede970a6355916a1333d2ca245522a6"
+    },
+    {
+      "path": "src/room/house-layout.ts",
+      "sha256": "8d4c8ed03f6909deb6fddcf3198939d4eb3a93903969fe78f0f68dece3ca258f"
+    },
+    {
+      "path": "src/room/placement-geometry.ts",
+      "sha256": "78b9086d1d1f3ffd8025a9d85fe16a080bcda16018ae8b5d8bc3d6919687e784"
+    },
+    {
+      "path": "src/room/player-movement.ts",
+      "sha256": "99894d83786af4ae156fd90d1d0ac2ed7440a92ba449959fb20de4445031e27c"
+    },
+    {
+      "path": "src/room/room-regions.ts",
+      "sha256": "7cd07b993804fb9ec20db35aa3c15594e306b6826f01746e7c46e450275a8169"
+    },
+    {
+      "path": "src/room/station-proximity.ts",
+      "sha256": "42d454fdb5bed6a9a775d8d3a0899b5a09cd18a75520fb8f7aa6f2cf051de39f"
+    },
+    {
+      "path": "src/room/wall-station-placement.ts",
+      "sha256": "cec264ad12e0c61afd5abee04a0e88cf2125577f7c7a971689837163de5410bb"
+    },
+    {
+      "path": "src/storage/db.ts",
+      "sha256": "2090b32b02f082a641217d026a2e3650bd4565894b150569be8d0540a1540197"
+    },
+    {
+      "path": "src/storage/migrate-room.ts",
+      "sha256": "10bd4216299583e9f6e866b16a03e23a12c2cf6b770ef054366df7a9d31c801e"
+    },
+    {
+      "path": "src/styles/app.css",
+      "sha256": "43c50a1300745b9ba17ca1f0e72a3fa5fb9409a270096ded51bbe8f14b4062c2"
+    },
+    {
+      "path": "src/styles/tokens.css",
+      "sha256": "7db297710d76ae981efd523837ed1f3b91e7dffa5b0ff98267bc7c9fb44d1bf2"
+    },
+    {
+      "path": "tsconfig.json",
+      "sha256": "b8c471e8701f2deffd81e34974d4145de5da3a4f8f00c1911da2992655157341"
+    },
+    {
+      "path": "vite.config.ts",
+      "sha256": "1bba601717c89d3c3ad27a071f56ad16e2d58597957f697533b7921d2e8d18fe"
+    },
+    {
+      "path": "vitest.config.ts",
+      "sha256": "3c4ee6f65f0f874bea63c265d6118c492a74d2c69fa1100ebf3a40947ca99f2e"
+    }
+  ]
+}
