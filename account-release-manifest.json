@@ -1,7 +1,7 @@
 {
   "archive": "account-release.tar.gz",
-  "sha256": "983d3df40f34a293214a241dce1779a1290676375e3c1dfe910cedea297fdfea",
-  "bytes": 21262021,
+  "sha256": "b315f16dd8ced9dcd8f919db97deef975efe50210dee42bae41e09abc628055b",
+  "bytes": 21265589,
   "files": [
     {
       "path": ".dockerignore",
@@ -9,7 +9,7 @@
     },
     {
       "path": ".env.example",
-      "sha256": "a2bb0cc21b277e6b0f8d5d9283ede2bd4eaf194ebabf25f0da76ee0430260f42"
+      "sha256": "973b061ce105fb00a069b7090e3736dcbe84cc76ec3a7d49050c8fa9bee4f290"
     },
     {
       "path": "Dockerfile",
@@ -17,7 +17,7 @@
     },
     {
       "path": "docs/account-setup.md",
-      "sha256": "5f1ec4b2263c9c71ce5086a1f01079ba450ac89204ed51f0cd0c4f3c9d95d427"
+      "sha256": "d376147bed2ae7bf80fa59b751e940fd1b591bbb58ca2d22d8dbd3996f9208f0"
     },
     {
       "path": "index.html",
@@ -709,7 +709,7 @@
     },
     {
       "path": "scripts/check-production.mjs",
-      "sha256": "aa54e76ce456cf1878303303b3a92139448fe932a5bbf62a30d395bb6f102e41"
+      "sha256": "befe785ef10ef75d9379ef23dd2cf86b05323519e14706fda7e544a5f1578eb7"
     },
     {
       "path": "scripts/container-entrypoint.sh",
@@ -741,7 +741,7 @@
     },
     {
       "path": "server/account.ts",
-      "sha256": "b0a8e8042c37f8dd8a2e5c0e3f8861b9f96a329f101742a1de2027a1b0498821"
+      "sha256": "c50c54699d4d88500252d122c42470d6ce08d2619b9b7dd16a988f0b9be758ad"
     },
     {
       "path": "server/ai-diagnostics.ts",
@@ -757,7 +757,7 @@
     },
     {
       "path": "server/app.ts",
-      "sha256": "6963176115137e1f71a3506d0f8328335e1e48e856225c9236e3d4e7bb0a347d"
+      "sha256": "0cbae45619ad1781907ebf37f8418ccda935bcf6ba4ba8bb6a1b654e26df1db3"
     },
     {
       "path": "server/future-render.ts",
@@ -765,7 +765,7 @@
     },
     {
       "path": "server/index.ts",
-      "sha256": "9ed22338e8b3efd61c015aa36ec676375d1d3c3f4695958a21e06cbc48914110"
+      "sha256": "62caab60630d2388007ce1eb4021d9322a2123b327863b9fde8a6b2f4e6aada3"
     },
     {
       "path": "server/life-ai.ts",
@@ -773,7 +773,7 @@
     },
     {
       "path": "server/operation-store.ts",
-      "sha256": "5acc5fd4d9724b219209738e2e5755ad4a8eb138d6d7e3fce8adb8e6ecfeef19"
+      "sha256": "d58d9ba1ddfd6991dcd36d7118a620b98e17022e6f478d875fe42e32dfcc7551"
     },
     {
       "path": "server/request-locale.ts",
@@ -785,19 +785,19 @@
     },
     {
       "path": "src/account/AccountProvider.tsx",
-      "sha256": "947a66798e080482e0f894fa4134bb65ff88b53e1af716c622a6e8064021e810"
+      "sha256": "a48b1070abcce8e51c3264e2de465c47d8138f4c03581085914c82fc46e4e116"
     },
     {
       "path": "src/account/AccountSettings.tsx",
-      "sha256": "2f5d3dc3325af00a09a3dccf525cc5c9a18d68839c54dc235359dbfe63aebff5"
+      "sha256": "03137fb62e63bf4ba450132327a4d262b0aecb7eecdce25b901382af67c3ae20"
     },
     {
       "path": "src/account/copy.ts",
-      "sha256": "1586e912521bd633ab9c22aea0c01fa8f66b131bb668ca5d33c9331df39e80ba"
+      "sha256": "26deebd7d63046011ca5722e81d2c85dd650df2872328af625aa40fc097ced53"
     },
     {
       "path": "src/account/http.ts",
-      "sha256": "ed1adeaf7671eafe8fa7ee3208fc43ae0a914cd574ce9c0e5640e14731a4431e"
+      "sha256": "77d99da269bac5e00c633b360b8f7f9af3ea8d47a30ce84f89005a8c4679e6ee"
     },
     {
       "path": "src/account/snapshot.ts",
@@ -809,7 +809,7 @@
     },
     {
       "path": "src/ai/client.ts",
-      "sha256": "a66515080ec203a30316988d78d3a51a9bf7369b903dadc4238db991b97e299f"
+      "sha256": "4303bf3e60cf464216ef4b31d5cc8dcbaee6a0c94f1a65aca0f5de65106dc390"
     },
     {
       "path": "src/ai/task-coordinator.ts",
@@ -1149,7 +1149,7 @@
     },
     {
       "path": "src/features/settings/SettingsPage.tsx",
-      "sha256": "af990cb84fb5c3a0d498f175ab1a49b8be6f605f9a598897b1858866d47ac1d1"
+      "sha256": "aa92743303385249edb90e998dc1bf479cd5122ce0d48b0083a1541ed6795ceb"
     },
     {
       "path": "src/features/shop/ShopPanel.tsx",
